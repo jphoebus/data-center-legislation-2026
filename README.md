@@ -23,7 +23,7 @@ How Pennsylvania, Virginia, Ohio, Maryland, and Georgia acted on data centers in
 - **After November 3, 2026:** Ohio's Substitute HB 646, which would cut new data center sales tax exemptions to 50% and create a data center rate class, is expected to return after the November election.
 - **November 17, 2026:** SCC evidentiary hearing on NextEra's proposed acquisition of Dominion Energy.
 - **Mid-December 2026:** Virginia Joint Subcommittee on Tax Policy recommendations on the exemption.
-- **2027 session:** In Pennsylvania, the same party will hold both chambers and the governorship (as reported). Incoming Senate leadership has listed data center guardrails among its priorities (as reported); no bill text or timing has been announced.
+- **2027 session:** In Pennsylvania, the same party will hold both chambers and the governorship (as reported). Incoming Senate leadership has listed data center guardrails among its priorities (as reported); no bill text or timing has been announced. Sen. Lisa Baker has announced legislation that would bar public agencies from nondisclosure agreements on proposed data centers, require at least two public meetings before a municipality approves a data center application, require documentation that the applicant has applied for electric service before those meetings, and strengthen reporting so costs don't shift to other customer classes; no bill number yet.
 - **January 2027:** Pennsylvania’s new legislative session begins; 2025–26 data center bills would need to be reintroduced.
 - **January 2027:** Maryland's exemption repeal effort; Virginia's 46 carried-over data center bills; Virginia water reporting takes effect.
 - **January 2027:** SCC decision on the NextEra–Dominion merger expected (as reported).
@@ -43,4 +43,4 @@ How Pennsylvania, Virginia, Ohio, Maryland, and Georgia acted on data centers in
 
 ## About
 
-Compiled by Joshua Phoebus, former Director of Performance and Transformation in the Office of Pennsylvania Governor Tom Wolf. Current as of December 3, 2026. For policy analysis only; not legal advice.
+Compiled by Joshua Phoebus, former Director of Performance and Transformation in the Office of Pennsylvania Governor Tom Wolf. Current as of December 4, 2026. For policy analysis only; not legal advice.
