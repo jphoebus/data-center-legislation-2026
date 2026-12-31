@@ -19,8 +19,6 @@ How Pennsylvania, Virginia, Ohio, Maryland, and Georgia acted on data centers in
 
 ## What to watch
 
-- **October 2026:** Virginia DEQ's retrofitting study for existing data centers in the Eastern Virginia Groundwater Management Area (due this month; not yet released as of Oct. 16, as reported).
-- **November 17, 2026:** SCC evidentiary hearing on NextEra's proposed acquisition of Dominion Energy.
 - **2027 session:** In Pennsylvania, the same party will hold both chambers and the governorship (as reported). Incoming Senate leadership has listed data center guardrails among its priorities (as reported); no bill text or timing has been announced. Sen. Lisa Baker has announced legislation that would bar public agencies from nondisclosure agreements on proposed data centers, require at least two public meetings before a municipality approves a data center application, require documentation that the applicant has applied for electric service before those meetings, and strengthen reporting so costs don't shift to other customer classes; no bill number yet.
 - **January 2027:** Pennsylvania’s new legislative session begins; 2025–26 data center bills would need to be reintroduced.
 - **January 2027:** Maryland's exemption repeal effort; Virginia's 46 carried-over data center bills; Virginia water reporting takes effect.
