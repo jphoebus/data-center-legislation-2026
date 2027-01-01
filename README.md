@@ -27,7 +27,6 @@ How Pennsylvania, Virginia, Ohio, Maryland, and Georgia acted on data centers in
 - **January 29, 2027:** Prince William County expects to publish its final data center overlay map.
 - **Ongoing:** Ohio Supreme Court review of the AEP tariff; Maryland PSC large load tariff decision.
 - **Pending:** DCED guidance for local governments on community benefit agreements, directed by Executive Order 2026-05; DCED said in October it hopes to release it ‘soon’ (as reported).
-- **Pending:** Gov. DeWine's action on HB 176, Ohio's data center bill.
 - **Pending:** Pennsylvania Bulletin publication of the PUC's proposed interconnection rules, which opens a 90-day comment period.
 
 ## Related comparisons
@@ -42,4 +41,4 @@ How Pennsylvania, Virginia, Ohio, Maryland, and Georgia acted on data centers in
 
 ## About
 
-Compiled by Joshua Phoebus, former Director of Performance and Transformation in the Office of Pennsylvania Governor Tom Wolf. Current as of December 31, 2026. For policy analysis only; not legal advice.
+Compiled by Joshua Phoebus, former Director of Performance and Transformation in the Office of Pennsylvania Governor Tom Wolf. Current as of January 1, 2027. For policy analysis only; not legal advice.
